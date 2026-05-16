@@ -1,0 +1,23 @@
+{
+  "name": "english-daily-next-migration",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "node scripts/build/build-next.mjs",
+    "build:direct": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "validate:data": "node scripts/verify/validate-vocabulary.mjs",
+    "smoke": "node scripts/verify/smoke-test.mjs"
+  },
+  "dependencies": {
+    "next": "15.3.2",
+    "react": "19.1.0",
+    "react-dom": "19.1.0"
+  },
+  "devDependencies": {
+    "eslint": "^9.39.4",
+    "eslint-config-next": "^15.3.2"
+  }
+}
